@@ -1,0 +1,5 @@
+print("Hello student")
+print("Welcome to the Python programming course!")
+print("Let's get started with some basic concepts.")
+print("Hello world")
+Print("Thisnis my second version")
